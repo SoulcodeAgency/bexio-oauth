@@ -23,11 +23,11 @@
     "react-dom": "19.3.1"
   },
   "devDependencies": {
-    "@playwright/test": "1.65.1",
+    "@playwright/test": "1.65.2",
     "@types/pg": "8.23.1",
     "@types/react": "19.3.3",
     "@types/react-dom": "19.3.0",
     "mock-bexio": "*",
-    "supabase": "3.4.0"
+    "supabase": "3.5.0"
   }
 }
