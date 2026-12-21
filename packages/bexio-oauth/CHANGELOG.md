@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.4.4](https://github.com/SoulcodeAgency/bexio-oauth/compare/v0.4.3...v0.4.4) (2026-12-21)
+
+
+### Bug Fixes
+
+* **deps:** bump the production-dependencies group across 1 directory with 4 updates ([#53](https://github.com/SoulcodeAgency/bexio-oauth/issues/53)) ([d6e8f04](https://github.com/SoulcodeAgency/bexio-oauth/commit/d6e8f0469cff051b24e9692a525cc139ede1a51e))
+
 ## [0.4.3](https://github.com/SoulcodeAgency/bexio-oauth/compare/v0.4.2...v0.4.3) (2026-12-07)
 
 
