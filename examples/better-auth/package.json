@@ -13,7 +13,7 @@
   },
   "dependencies": {
     "@soulcode/bexio-oauth": "*",
-    "better-auth": "1.7.30",
+    "better-auth": "1.7.32",
     "jose": "6.3.1",
     "next": "16.5.3",
     "pg": "8.23.1",
